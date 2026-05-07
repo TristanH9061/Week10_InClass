@@ -1,1 +1,10 @@
-[]
+[
+    {
+        "name": "bob",
+        "email": "bob@culver.edu"
+    },
+    {
+        "name": "Bob",
+        "email": "bob@culver.edu"
+    }
+]
